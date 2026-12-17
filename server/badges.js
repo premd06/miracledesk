@@ -113,7 +113,11 @@ function computeBadges(agents, deals) {
 // at most — it's a quick glance, not a history page.
 function buildFeed(deals, todayText) {
   const today = todayText || new Date().toISOString().slice(0, 10)
-  const in60Days = new Date(Date.now() + 60 * 24 * 60 * 60 * 1000)
+  // 60 days out from today (not from the real clock — the tests pass
+  // their own today in, and this has to agree with it)
+  const in60Days = new Date(
+    new Date(today + 'T00:00:00Z').getTime() + 60 * 24 * 60 * 60 * 1000
+  )
     .toISOString()
     .slice(0, 10)
 
