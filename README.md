@@ -94,7 +94,7 @@ every agent has their own yearly goal (the office goal is just everyone's added 
 
 ## status
 
-just started (oct 2026). building it in small commits, same as my other projects — the plan is in ROADMAP.md.
+feature-complete (nov 2026) and pilot-ready: logins, roles, audit trail, backups, csv import, the lot — 95 tests on the server. what's left is putting it on a real server for a real office (domain + the email that sends password resets), which is written down in DEPLOY.md. the plan and how it got here are in ROADMAP.md.
 
 ---
 
